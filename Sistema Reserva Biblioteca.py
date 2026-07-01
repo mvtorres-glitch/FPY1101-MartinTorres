@@ -23,9 +23,12 @@ def generar_resumen(nombre, carrera, libro, dias):
     print(f"Días de reserva: {dias}")
 
     if dias > 14:
+        dias_atraso = dias - 14
+        multa_total = dias_atraso * 500 
         print("\n Alerta: La cantidad de dias excede el limite permitido de 14 dias")
+        print(f"Multa acumulada por retraso: ${multa_total} CLP.")
     else:
-        print("\n Reserva realizada exitosamente.")
+        print("\n Reserva realizada dentro del plazo permitido sin multas.")
 
 print("--- Sistema de reserva de biblioteca ---")
 nombre, carrera = registrar_usuario()
