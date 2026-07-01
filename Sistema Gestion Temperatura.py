@@ -27,7 +27,12 @@ for i in range(1, 6):
 promedio = calcular_promedio(temperaturas)
 alerta = obtener_alerta(promedio)
 
+temperatura_maxima = max(temperatura)
+temperatura_minima = min(temperatura)
+
 print("\n --- Reporte Final ---")
 print(f"Temperaturas ingresadas: {temperaturas}")
+print(f"Temperatura mas baja: {temperatura_minima}")
+print(f"Temperatura mas alta: {temperatura_maxima}")
 print(f"Promedio de temperaturas: {promedio}°C")
 print(alerta)
